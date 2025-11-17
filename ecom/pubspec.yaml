@@ -1,0 +1,37 @@
+name: ecom
+description: A new Flutter ecommerce UI project.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  lottie: ^3.2.0          # ok to keep this version
+  provider: ^6.1.2        # ✅ add this
+  image_picker: ^1.1.2    # ✅ add this
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/order_success.json
+    - assets/images/avatar.jpg
+    - assets/images/intro.png
+    - assets/images/intro1.png
+    - assets/images/intro2.png
+    - assets/images/laptop.jpg
+    - assets/images/mastercard.png
+    - assets/images/shoe.jpg
+    - assets/images/shoe2.jpg
+    - assets/images/shoes2.jpg
